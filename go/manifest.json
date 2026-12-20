@@ -1,36 +1,36 @@
 {
  "apk": {
-  "sha256": "c57c4af264c14de25e20beb5e1c91b1364601d04002dddb26a176371737c41c6",
-  "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/KrakenCoach-1.0.84.apk"
+  "sha256": "8f6d9f1dccc34eaf53c549011d2bb49965ef379db71783c4dddde6dfc209fc8e",
+  "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/KrakenCoach-1.0.85.apk"
  },
  "binaries": {
   "linux-arm": {
    "gz": {
-    "sha256": "afcf945d638fb41678996c48f997dc35a286ae3b14fb1d728bbf83d6f61917f7",
-    "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.84-linux-arm.gz"
+    "sha256": "fd2c5bca16d1b08114b50e91174dc9c681c38d4e522ec0d40e2be90cbb8a1a0c",
+    "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.85-linux-arm.gz"
    },
-   "sha256": "8569df46e4aface03f5fff53022f26f9f300c78c9257c09292b40ca65e637617",
-   "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.84-linux-arm"
+   "sha256": "2b56393358d7e94e0a58611e71e75b5f677b303ceca9bbc1e6977d883b2e9175",
+   "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.85-linux-arm"
   },
   "linux-arm64": {
    "gz": {
-    "sha256": "239ace8ea62e02f08f1c2cbe5e528fd12bedf292cebbfd4ba8b3f1ed0b55854c",
-    "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.84-linux-arm64.gz"
+    "sha256": "596aac41668c9b7e032e4c2e64567c5befd27adba05d92be6bbccf3d1655fc7f",
+    "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.85-linux-arm64.gz"
    },
-   "sha256": "9d623eca732cc92090123c1c2a54c7d3c8862504c62111b6623e723e55c8c629",
-   "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.84-linux-arm64"
+   "sha256": "434386d395b6fe191baad48e14a810630e5a5adb19106b1e3c181e8a428bc859",
+   "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.85-linux-arm64"
   },
   "windows-amd64": {
    "gz": {
-    "sha256": "55198c1572f06fcb7ed9110eb5370fda7034c4a6b5fa011e5b4268c70c49756d",
-    "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.84-windows-amd64.exe.gz"
+    "sha256": "24f3b1bc005c4d2baaad8e2a6c5659f48d6e18a23edb92dd5772967271e9d732",
+    "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.85-windows-amd64.exe.gz"
    },
-   "sha256": "1f75fbe1cbe00c397fb8331c156abbc88ccb8db52749fcb57d51a5adddf44f2e",
-   "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.84-windows-amd64.exe"
+   "sha256": "d0780c5b78acf4859c50f381ca837feeabbfb0ad580478115e6699489a333666",
+   "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.85-windows-amd64.exe"
   }
  },
- "sha256": "1f75fbe1cbe00c397fb8331c156abbc88ccb8db52749fcb57d51a5adddf44f2e",
- "sig": "5gJ91C7fJJfLXTzBXXMDnMDzCagE0kAuVBWM3D4OCnGuIfTzucg7D9krAYBaCu0ufC+ETMmu4VrIuqZ8d3MXAA==",
- "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.84-windows-amd64.exe",
- "version": "1.0.84"
+ "sha256": "d0780c5b78acf4859c50f381ca837feeabbfb0ad580478115e6699489a333666",
+ "sig": "G76gzuMXJzmtOloizv2UDjWJ7fYhf42YY3Abkop54ROBc2jezTQpm6BK/OESsnfk8nLMFq7Um23+izhPxfIfAA==",
+ "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.85-windows-amd64.exe",
+ "version": "1.0.85"
 }
