@@ -1,29 +1,29 @@
 {
  "apk": {
-  "sha256": "1e15ee63ab337edde11d686417f4c75834f865153628cc3e46426060d91a9e47",
-  "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/KrakenCoach-1.0.99.apk"
+  "sha256": "9d364c78cfb2ed3836950245498873631cbce2681d2f4b35c912a3fe344e2492",
+  "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/KrakenCoach-1.0.100.apk"
  },
  "binaries": {
   "linux-arm": {
    "gz": {
-    "sha256": "71a8ee89d9dbde227624cf5ffd3d0a4b3650594db1c638f073aa627c9f3daf14",
-    "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.99-linux-arm.gz"
+    "sha256": "cfd1b768cd4e9818e9965451baec7174ba0bc018c8a19c81a5f990fa9903a427",
+    "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.100-linux-arm.gz"
    },
-   "sha256": "47ae2987a4f545292fa5d57d4b708f96f75600b093e1c74006f3f6cdd48588c6",
-   "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.99-linux-arm"
+   "sha256": "1cc062e27bd7faa734ac4105aef5d6978eba28f995663d981b89bd9a0f3c1368",
+   "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.100-linux-arm"
   },
   "linux-arm64": {
    "gz": {
-    "sha256": "1ad1b895095fb5ffeb83db7e528397f4dbe8791b14950d041980659902265bb8",
-    "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.99-linux-arm64.gz"
+    "sha256": "59d48ed074c4c85bb74f620429e7133b136adee70f4e6f20282ba3d0b15ebcc9",
+    "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.100-linux-arm64.gz"
    },
-   "sha256": "11349104124eacaa04aef211715aa76d99effd51c1031bba9d98864b030e8a4c",
-   "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.99-linux-arm64"
+   "sha256": "5ab14fbacd7ee924ac87741c1b69e3fc077bd29e070a63d67f79e660920d3966",
+   "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.100-linux-arm64"
   }
  },
- "notes": "Route and leg times to upwind marks are corrected, and so is the tide at Port Phillip Heads: build your routes again. Legs follows the boat, and the Coach has the forecast your route was built on. Every device shows the same sails up. The course list is in order, next races first. Forecasts download at any hour. A pinged start line shows on the Navigator. Battery volts in Data in.",
- "sha256": "47ae2987a4f545292fa5d57d4b708f96f75600b093e1c74006f3f6cdd48588c6",
- "sig": "a9N/qDTLSDejwkoRV98Y6G9EsaWBXqGujPINS2BEYunl+in0kVD3msYrj9lNi2d42Bkt7IwBoc/P6GyR+jiaDg==",
- "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.99-linux-arm",
- "version": "1.0.99"
+ "notes": "When a route plays you see the boat, and the speed and wind the route expects at that time. Choose which weather models sail, and the weather window's From and To. Trips can start in a berth. Hobart routes keep outside Bruny Island: build yours again. The phone app starts again after it leaves the boat's Wi-Fi. Since 1.0.92, times to upwind marks and the tide at the Heads are corrected.",
+ "sha256": "1cc062e27bd7faa734ac4105aef5d6978eba28f995663d981b89bd9a0f3c1368",
+ "sig": "vajcuXbwbPlBgFFFm7xJ9/dvlEgq567GqcvwLFE6HYpUTYETkiSkvF5szuQbvi+VUwCLRKbOkEKYCXsByLZODQ==",
+ "url": "https://raw.githubusercontent.com/ryanwalkeroz-del/krakencoach-releases/main/go/krakencoach-1.0.100-linux-arm",
+ "version": "1.0.100"
 }
